@@ -70,10 +70,10 @@ The Playwright workflows require Chromium, a local frontend and a backend config
 
 ## Docker and Render
 
-The root Dockerfile builds the frontend with Node 22 and runs FastAPI on Python 3.12. The image explicitly forces public demo mode at startup. Render can build it from the repository root using its Docker runtime. The included `render.yaml` specifies a free web service, `/health` and `TRENDSCOUT_DEMO=1`; the application binds `0.0.0.0` to the supplied `PORT`. No external database, disk, paid API or key is required. The container and cloud deployment still require real-world verification.
+The root Dockerfile builds the frontend with Node 22 and runs FastAPI on Python 3.12. The image explicitly forces public demo mode at startup. Render can build it from the repository root using its Docker runtime. The included `render.yaml` specifies a free web service, `/health` and `TRENDSCOUT_DEMO=1`; the application binds `0.0.0.0` to the supplied `PORT`. No external database, disk, paid API or key is required. The live Render demo has been checked for health, synthetic read-only data, pricing, stateless scenarios, Excel reports, and rejection of write requests. Uploads, edits, and saved scenarios are unavailable in demo mode.
 
 ## Limitations
 
-This is a synthetic, read-only portfolio demo, not a production service. It has bounded request sizes and concurrency but no distributed rate limiting or authentication. Free hosting can spin down and is subject to platform limits. Verify dependencies, security and the actual hosted image before sharing publicly. Python dependencies are version-ranged, not locked. No software license is granted by this README; third-party dependencies retain their own licenses.
+This is a synthetic, read-only portfolio demo, not a production service. It has bounded request sizes and concurrency but no distributed rate limiting or authentication. Free hosting can spin down and is subject to platform limits. Verify dependencies, security and the actual hosted image before sharing publicly. Python dependencies are version-ranged, not locked. No software license is granted by this README; third-party dependencies retain their own licenses. See [third-party notices](THIRD_PARTY_NOTICES.md) for the locally resolved dependency inventory and remaining attribution gaps.
 
 Maintainer: Morteza Roostaie
