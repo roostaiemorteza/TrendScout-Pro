@@ -4,7 +4,7 @@ TrendScout Pro helps marketplace sellers understand contribution profitability a
 
 The application supports spreadsheet import and validation, product profitability analysis, individual and batch price recommendations, scenario comparison, and Excel reports. The public demo uses 56 fictional products and is read-only: uploads, edits, saved scenarios and settings changes are disabled. Calculations and scenario comparisons remain available without storing visitor data.
 
-**Live demo:** Add a verified URL here after deployment and review.
+**Live demo:** [trendscout-pro.onrender.com](https://trendscout-pro.onrender.com/) — Explore synthetic data in a read-only demo with pricing, scenario comparison, and Excel reports.
 
 ![Dashboard](docs/images/1440-dashboard-viewport.png)
 ![Pricing](docs/images/1440-pricing.png)
