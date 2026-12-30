@@ -1,0 +1,35 @@
+import { expect, test } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+
+test('imports a sample, previews pricing, saves a scenario and downloads a report', async ({page}) => {
+  test.skip(process.env.TRENDSCOUT_E2E_DISPOSABLE_DB !== '1', 'Set TRENDSCOUT_E2E_DISPOSABLE_DB=1 only when the running backend uses an empty disposable database.');
+  const base = process.env.TRENDSCOUT_E2E_URL || 'http://127.0.0.1:5174';
+  await page.goto(`${base}/imports`);
+  page.on('dialog', dialog => dialog.accept());
+  const downloadPromise = page.waitForEvent('download');
+  await page.getByRole('button', {name: 'Örnek dosya'}).click();
+  const sample = await downloadPromise;
+  const samplePath = await sample.path();
+  if (!samplePath) throw new Error('Sample download did not produce a local file.');
+  await page.locator('input[type=file]').setInputFiles({name: sample.suggestedFilename(), mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', buffer: readFileSync(samplePath)});
+  await page.getByRole('button', {name: 'Önizle'}).click();
+  await expect(page.getByText('3. Doğrulama ve onay')).toBeVisible();
+  await page.getByRole('button', {name: 'Aktarımı onayla'}).click();
+  await expect(page.getByText('Aktarım tamamlandı')).toBeVisible();
+  await page.goto(`${base}/pricing`);
+  await page.locator('.select-list input[type=checkbox]').first().check();
+  await page.getByRole('button', {name: 'Önerileri hesapla'}).click();
+  await expect(page.getByRole('columnheader', {name: 'Önerilen fiyat'})).toBeVisible();
+  await page.goto(`${base}/scenarios`);
+  await page.locator('.select-list input[type=checkbox]').first().check();
+  await page.getByRole('button', {name: 'Simülasyonu çalıştır'}).click();
+  await page.getByLabel('Senaryo adı').fill('Disposable E2E scenario');
+  await page.getByRole('button', {name: 'Senaryoyu kaydet'}).click();
+  await expect(page.getByText('Disposable E2E scenario')).toBeVisible();
+  await page.goto(`${base}/reports`);
+  const reportPromise = page.waitForEvent('download');
+  await page.getByRole('button', {name: 'İndir'}).first().click();
+  expect((await reportPromise).suggestedFilename()).toMatch(/\.xlsx$/);
+  await page.getByRole('button', {name: 'Change language'}).click();
+  await expect(page.getByRole('heading', {name: 'Reports'})).toBeVisible();
+});

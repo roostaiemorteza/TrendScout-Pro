@@ -1,0 +1,16 @@
+.git
+.codex
+.agents
+.verification
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.env
+**/.env.*
+**/*.db
+**/*.sqlite*
+**/data
+**/dist
+**/test-results
+**/*.log

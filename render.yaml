@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: trendscout-portfolio-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: TRENDSCOUT_DEMO
+        value: "1"

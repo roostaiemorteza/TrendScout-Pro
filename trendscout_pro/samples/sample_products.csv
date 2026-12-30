@@ -1,0 +1,71 @@
+sku,product_name,marketplace,category,selling_price_gross,purchase_cost_net,shipping_cost_net,packaging_cost_net,other_cost_net,vat_rate,commission_rate,target_margin,quantity_sold
+SYN00001,Synthetic Example 1,Trendyol,Electronics Accessories,100.00,50.00,0,0,0,0.20,0.10,0.20,0
+SYN00002,Synthetic Example 2,Hepsiburada,Home & Kitchen,100.00,95.00,0,0,0,0.20,0.10,0.20,1
+SYN00003,Synthetic Example 3,Amazon Türkiye,Personal Care,100.00,90.00,0,0,0,0,0.10,0.20,2
+SYN00004,Synthetic Example 4,Independent Store,Office Supplies,200.00,130.00,0,0,0,0.20,0.10,0.20,3
+SYN00005,Synthetic Example 5,Trendyol,Sports Accessories,300.00,100.00,0,0,0,0.20,0.60,0.50,4
+SYN00006,Synthetic Example 6,Hepsiburada,Pet Supplies,100.00,50.00,0,0,0,0.20,0.10,0.20,5
+SYN00007,Synthetic Example 7,Amazon Türkiye,Fashion Accessories,100.00,95.00,0,0,0,0.20,0.10,0.20,6
+SYN00008,Synthetic Example 8,Independent Store,Electronics Accessories,100.00,90.00,0,0,0,0,0.10,0.20,7
+SYN00009,Synthetic Example 9,Trendyol,Home & Kitchen,200.00,130.00,0,0,0,0.20,0.10,0.20,8
+SYN00010,Synthetic Example 10,Hepsiburada,Personal Care,300.00,100.00,0,0,0,0.20,0.60,0.50,9
+SYN00011,Synthetic Example 11,Amazon Türkiye,Office Supplies,100.00,50.00,0,0,0,0.20,0.10,0.20,10
+SYN00012,Synthetic Example 12,Independent Store,Sports Accessories,100.00,95.00,0,0,0,0.20,0.10,0.20,0
+SYN00013,Synthetic Example 13,Trendyol,Pet Supplies,100.00,90.00,0,0,0,0,0.10,0.20,1
+SYN00014,Synthetic Example 14,Hepsiburada,Fashion Accessories,200.00,130.00,0,0,0,0.20,0.10,0.20,2
+SYN00015,Synthetic Example 15,Amazon Türkiye,Electronics Accessories,300.00,100.00,0,0,0,0.20,0.60,0.50,3
+SYN00016,Synthetic Example 16,Independent Store,Home & Kitchen,100.00,50.00,0,0,0,0.20,0.10,0.20,4
+SYN00017,Synthetic Example 17,Trendyol,Personal Care,100.00,95.00,0,0,0,0.20,0.10,0.20,5
+SYN00018,Synthetic Example 18,Hepsiburada,Office Supplies,100.00,90.00,0,0,0,0,0.10,0.20,6
+SYN00019,Synthetic Example 19,Amazon Türkiye,Sports Accessories,200.00,130.00,0,0,0,0.20,0.10,0.20,7
+SYN00020,Synthetic Example 20,Independent Store,Pet Supplies,300.00,100.00,0,0,0,0.20,0.60,0.50,8
+SYN00021,Synthetic Example 21,Trendyol,Fashion Accessories,100.00,50.00,0,0,0,0.20,0.10,0.20,9
+SYN00022,Synthetic Example 22,Hepsiburada,Electronics Accessories,100.00,95.00,0,0,0,0.20,0.10,0.20,10
+SYN00023,Synthetic Example 23,Amazon Türkiye,Home & Kitchen,100.00,90.00,0,0,0,0,0.10,0.20,0
+SYN00024,Synthetic Example 24,Independent Store,Personal Care,200.00,130.00,0,0,0,0.20,0.10,0.20,1
+SYN00025,Synthetic Example 25,Trendyol,Office Supplies,300.00,100.00,0,0,0,0.20,0.60,0.50,2
+SYN00026,Synthetic Example 26,Hepsiburada,Sports Accessories,100.00,50.00,0,0,0,0.20,0.10,0.20,3
+SYN00027,Synthetic Example 27,Amazon Türkiye,Pet Supplies,100.00,95.00,0,0,0,0.20,0.10,0.20,4
+SYN00028,Synthetic Example 28,Independent Store,Fashion Accessories,100.00,90.00,0,0,0,0,0.10,0.20,5
+SYN00029,Synthetic Example 29,Trendyol,Electronics Accessories,200.00,130.00,0,0,0,0.20,0.10,0.20,6
+SYN00030,Synthetic Example 30,Hepsiburada,Home & Kitchen,300.00,100.00,0,0,0,0.20,0.60,0.50,7
+SYN00031,Synthetic Example 31,Amazon Türkiye,Personal Care,100.00,50.00,0,0,0,0.20,0.10,0.20,8
+SYN00032,Synthetic Example 32,Independent Store,Office Supplies,100.00,95.00,0,0,0,0.20,0.10,0.20,9
+SYN00033,Synthetic Example 33,Trendyol,Sports Accessories,100.00,90.00,0,0,0,0,0.10,0.20,10
+SYN00034,Synthetic Example 34,Hepsiburada,Pet Supplies,200.00,130.00,0,0,0,0.20,0.10,0.20,0
+SYN00035,Synthetic Example 35,Amazon Türkiye,Fashion Accessories,300.00,100.00,0,0,0,0.20,0.60,0.50,1
+SYN00036,Synthetic Example 36,Independent Store,Electronics Accessories,100.00,50.00,0,0,0,0.20,0.10,0.20,2
+SYN00037,Synthetic Example 37,Trendyol,Home & Kitchen,100.00,95.00,0,0,0,0.20,0.10,0.20,3
+SYN00038,Synthetic Example 38,Hepsiburada,Personal Care,100.00,90.00,0,0,0,0,0.10,0.20,4
+SYN00039,Synthetic Example 39,Amazon Türkiye,Office Supplies,200.00,130.00,0,0,0,0.20,0.10,0.20,5
+SYN00040,Synthetic Example 40,Independent Store,Sports Accessories,300.00,100.00,0,0,0,0.20,0.60,0.50,6
+SYN00041,Synthetic Example 41,Trendyol,Pet Supplies,100.00,50.00,0,0,0,0.20,0.10,0.20,7
+SYN00042,Synthetic Example 42,Hepsiburada,Fashion Accessories,100.00,95.00,0,0,0,0.20,0.10,0.20,8
+SYN00043,Synthetic Example 43,Amazon Türkiye,Electronics Accessories,100.00,90.00,0,0,0,0,0.10,0.20,9
+SYN00044,Synthetic Example 44,Independent Store,Home & Kitchen,200.00,130.00,0,0,0,0.20,0.10,0.20,10
+SYN00045,Synthetic Example 45,Trendyol,Personal Care,300.00,100.00,0,0,0,0.20,0.60,0.50,0
+SYN00046,Synthetic Example 46,Hepsiburada,Office Supplies,100.00,50.00,0,0,0,0.20,0.10,0.20,1
+SYN00047,Synthetic Example 47,Amazon Türkiye,Sports Accessories,100.00,95.00,0,0,0,0.20,0.10,0.20,2
+SYN00048,Synthetic Example 48,Independent Store,Pet Supplies,100.00,90.00,0,0,0,0,0.10,0.20,3
+SYN00049,Synthetic Example 49,Trendyol,Fashion Accessories,200.00,130.00,0,0,0,0.20,0.10,0.20,4
+SYN00050,Synthetic Example 50,Hepsiburada,Electronics Accessories,300.00,100.00,0,0,0,0.20,0.60,0.50,5
+SYN00051,Synthetic Example 51,Amazon Türkiye,Home & Kitchen,100.00,50.00,0,0,0,0.20,0.10,0.20,6
+SYN00052,Synthetic Example 52,Independent Store,Personal Care,100.00,95.00,0,0,0,0.20,0.10,0.20,7
+SYN00053,Synthetic Example 53,Trendyol,Office Supplies,100.00,90.00,0,0,0,0,0.10,0.20,8
+SYN00054,Synthetic Example 54,Hepsiburada,Sports Accessories,200.00,130.00,0,0,0,0.20,0.10,0.20,9
+SYN00055,Synthetic Example 55,Amazon Türkiye,Pet Supplies,300.00,100.00,0,0,0,0.20,0.60,0.50,10
+SYN00056,Synthetic Example 56,Independent Store,Fashion Accessories,100.00,50.00,0,0,0,0.20,0.10,0.20,0
+SYN00057,Synthetic Example 57,Trendyol,Electronics Accessories,100.00,95.00,0,0,0,0.20,0.10,0.20,1
+SYN00058,Synthetic Example 58,Hepsiburada,Home & Kitchen,100.00,90.00,0,0,0,0,0.10,0.20,2
+SYN00059,Synthetic Example 59,Amazon Türkiye,Personal Care,200.00,130.00,0,0,0,0.20,0.10,0.20,3
+SYN00060,Synthetic Example 60,Independent Store,Office Supplies,300.00,100.00,0,0,0,0.20,0.60,0.50,4
+SYN00061,Synthetic Example 61,Trendyol,Sports Accessories,100.00,50.00,0,0,0,0.20,0.10,0.20,5
+SYN00062,Synthetic Example 62,Hepsiburada,Pet Supplies,100.00,95.00,0,0,0,0.20,0.10,0.20,6
+SYN00063,Synthetic Example 63,Amazon Türkiye,Fashion Accessories,100.00,90.00,0,0,0,0,0.10,0.20,7
+SYN00064,Synthetic Example 64,Independent Store,Electronics Accessories,200.00,130.00,0,0,0,0.20,0.10,0.20,8
+SYN00065,Synthetic Example 65,Trendyol,Home & Kitchen,300.00,100.00,0,0,0,0.20,0.60,0.50,9
+SYN00066,Synthetic Example 66,Hepsiburada,Personal Care,100.00,50.00,0,0,0,0.20,0.10,0.20,10
+SYN00067,Synthetic Example 67,Amazon Türkiye,Office Supplies,100.00,95.00,0,0,0,0.20,0.10,0.20,0
+SYN00068,Synthetic Example 68,Independent Store,Sports Accessories,100.00,90.00,0,0,0,0,0.10,0.20,1
+SYN00069,Synthetic Example 69,Trendyol,Pet Supplies,200.00,130.00,0,0,0,0.20,0.10,0.20,2
+SYN00070,Synthetic Example 70,Hepsiburada,Fashion Accessories,300.00,100.00,0,0,0,0.20,0.60,0.50,3
